@@ -1,0 +1,70 @@
+{
+  "V1": {
+    "width": 1280,
+    "height": 576,
+    "fps": 24.0,
+    "strokes": [
+      {
+        "stroke_id": "F01",
+        "start_frame": 24,
+        "end_frame_exclusive": 60,
+        "contact_estimate_frames_inclusive": [
+          43,
+          45
+        ]
+      },
+      {
+        "stroke_id": "F02",
+        "start_frame": 96,
+        "end_frame_exclusive": 138,
+        "contact_estimate_frames_inclusive": [
+          118,
+          120
+        ]
+      },
+      {
+        "stroke_id": "F03",
+        "start_frame": 174,
+        "end_frame_exclusive": 212,
+        "contact_estimate_frames_inclusive": [
+          198,
+          200
+        ]
+      }
+    ]
+  },
+  "V2": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0000234668519,
+    "strokes": [
+      {
+        "stroke_id": "V2_F01",
+        "start_frame": 6,
+        "end_frame_exclusive": 60,
+        "contact_estimate_frames_inclusive": [
+          32,
+          34
+        ]
+      },
+      {
+        "stroke_id": "V2_F02",
+        "start_frame": 93,
+        "end_frame_exclusive": 150,
+        "contact_estimate_frames_inclusive": [
+          120,
+          122
+        ]
+      },
+      {
+        "stroke_id": "V2_F03",
+        "start_frame": 171,
+        "end_frame_exclusive": 219,
+        "contact_estimate_frames_inclusive": [
+          195,
+          197
+        ]
+      }
+    ]
+  }
+}

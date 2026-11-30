@@ -1,0 +1,9 @@
+experiment,date,input,configuration,observed_result
+pose_v1_full,2026-10-21,practice V1,"MediaPipe Full, CPU, full frame",233/233 decoded frames with a pose
+pose_v1_heavy,2026-10-21,practice V1,"MediaPipe Heavy, CPU, full frame",233/233 decoded frames with a pose
+pose_v1_roi,2026-10-21,practice V1,"MediaPipe Full, CPU, fixed crop",233/233 decoded frames with a pose
+pose_v2_full,2026-10-22,practice V2,"MediaPipe Full, CPU, full frame",1587/1598 decoded frames with a pose
+professional_cohort,2026-11-30,Fine-Tennis10 2D,"groundstrokes, right handed, unique, coverage >=0.70",987 strokes from 50 players
+professional_reference,2026-11-30,2022 professional winners,player-equal quantiles,236 strokes from 41 players
+outcome_baseline,2026-11-30,2022 development / 2023 test,"balanced logistic regression, seed 5801",593 development; 197 test; AUC 0.64339582; balanced accuracy 0.62104072
+practice_comparison,2026-11-30,two local recordings,"Full, 4 common metrics, whole-stroke statistics",4/6 qualified for comparison; 2/6 withheld for coverage

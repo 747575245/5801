@@ -1,0 +1,36 @@
+{
+  "archive_jsons": 16154,
+  "candidate_clips": 3155,
+  "candidate_frames": 256579,
+  "candidate_players": 174,
+  "candidate_matches": 231,
+  "contexts": {
+    "Retour": 1844,
+    "Autre(Fonddecourt)": 1241,
+    "": 30,
+    "Passing": 20,
+    "Smash": 10,
+    "Volée": 9,
+    "Amorti": 1
+  },
+  "revers_inside_forehand_folder": 30,
+  "ground_clips": 1241,
+  "ground_players": 60,
+  "ground_matches": 67,
+  "ground_match_codes": {
+    "SM": 1241
+  },
+  "ground_exact_duplicates": 4,
+  "ground_after_deduplication": 1237,
+  "ground_right_clips": 1061,
+  "ground_right_players": 50,
+  "ground_right_usable_clips": 987,
+  "ground_right_usable_players": 50,
+  "ground_right_usable_matches": 66,
+  "usable_by_outcome": {
+    "FauteDirecte": 476,
+    "CoupGagnant": 314,
+    "FauteProvoquée": 196,
+    "": 1
+  }
+}

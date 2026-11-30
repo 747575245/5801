@@ -1,0 +1,202 @@
+{
+  "eligible_professional_strokes": 987,
+  "reference": {
+    "elbow_p10_deg": {
+      "p05": 24.060447946666667,
+      "p25": 56.61194939911,
+      "p50": 71.56505,
+      "p75": 88.46716032699297,
+      "p95": 103.72544600466198
+    },
+    "reach_p90_torso": {
+      "p05": 1.033862,
+      "p25": 1.1796168717948718,
+      "p50": 1.2986061484162896,
+      "p75": 1.4565969686609677,
+      "p95": 1.7538644690909027
+    },
+    "height_p90_torso": {
+      "p05": -0.2710818282828282,
+      "p25": -0.07128233177933177,
+      "p50": 0.04850601249417255,
+      "p75": 0.1780911538461539,
+      "p95": 0.6130335555555549
+    },
+    "knee_p10_deg": {
+      "p05": 80.39699254212454,
+      "p25": 98.9214079090909,
+      "p50": 108.89057125274725,
+      "p75": 115.24433996114992,
+      "p95": 126.18432866868683
+    }
+  },
+  "validation": {
+    "development": {
+      "n": 593,
+      "players": 44,
+      "matches": 47,
+      "years": [
+        2022
+      ],
+      "outcomes": {
+        "FauteDirecte": 357,
+        "CoupGagnant": 236
+      }
+    },
+    "test": {
+      "n": 197,
+      "players": 15,
+      "matches": 17,
+      "years": [
+        2023
+      ],
+      "outcomes": {
+        "FauteDirecte": 119,
+        "CoupGagnant": 78
+      }
+    },
+    "reference_winners": {
+      "n": 236,
+      "players": 41,
+      "matches": 45,
+      "years": [
+        2022
+      ],
+      "outcomes": {
+        "CoupGagnant": 236
+      }
+    },
+    "test_winners": {
+      "n": 78,
+      "players": 15,
+      "matches": 17,
+      "years": [
+        2023
+      ],
+      "outcomes": {
+        "CoupGagnant": 78
+      }
+    },
+    "shared_player_names": 10,
+    "auc": 0.643395819866408,
+    "auc_95pct_match_bootstrap": [
+      0.5625003767608037,
+      0.7104684786069939
+    ],
+    "balanced_accuracy": 0.6210407239819005,
+    "confusion_matrix_error_winner": [
+      [
+        70,
+        49
+      ],
+      [
+        27,
+        51
+      ]
+    ],
+    "test_winners_outside_at_least_one_band": 24,
+    "test_winners_outside_per_band": {
+      "elbow_p10_deg": 11,
+      "reach_p90_torso": 3,
+      "height_p90_torso": 3,
+      "knee_p10_deg": 10
+    },
+    "test_winners_above_knee_p95": 5,
+    "knee_upper_limit_omit_one_reference_player": [
+      125.89622148372605,
+      126.20260026868684
+    ]
+  },
+  "practice": [
+    {
+      "stroke": "V1_F01",
+      "first_frame": 24,
+      "last_frame": 59,
+      "span_frames": 36,
+      "complete_frames": 33,
+      "coverage": 0.9166666666666666,
+      "enough_data": true,
+      "elbow_p10_deg": 42.66184533240913,
+      "reach_p90_torso": 1.223631355730502,
+      "height_p90_torso": 0.11995420656886459,
+      "knee_p10_deg": 132.50419280037735,
+      "outside": [
+        "knee_p10_deg > p95"
+      ]
+    },
+    {
+      "stroke": "V1_F02",
+      "first_frame": 96,
+      "last_frame": 137,
+      "span_frames": 42,
+      "complete_frames": 38,
+      "coverage": 0.9047619047619048,
+      "enough_data": true,
+      "elbow_p10_deg": 59.146126866979486,
+      "reach_p90_torso": 1.5522213113635224,
+      "height_p90_torso": 0.2591868874374551,
+      "knee_p10_deg": 133.49750103888238,
+      "outside": [
+        "knee_p10_deg > p95"
+      ]
+    },
+    {
+      "stroke": "V1_F03",
+      "first_frame": 174,
+      "last_frame": 211,
+      "span_frames": 38,
+      "complete_frames": 38,
+      "coverage": 1.0,
+      "enough_data": true,
+      "elbow_p10_deg": 85.25173124682017,
+      "reach_p90_torso": 1.6321124178181847,
+      "height_p90_torso": 0.4262658612254021,
+      "knee_p10_deg": 116.20731005195562,
+      "outside": []
+    },
+    {
+      "stroke": "V2_F01",
+      "first_frame": 6,
+      "last_frame": 59,
+      "span_frames": 54,
+      "complete_frames": 41,
+      "coverage": 0.7592592592592593,
+      "enough_data": true,
+      "elbow_p10_deg": 28.704633896783925,
+      "reach_p90_torso": 1.2434585085183376,
+      "height_p90_torso": 0.1269589952448531,
+      "knee_p10_deg": 127.01029127451118,
+      "outside": [
+        "knee_p10_deg > p95"
+      ]
+    },
+    {
+      "stroke": "V2_F02",
+      "first_frame": 93,
+      "last_frame": 149,
+      "span_frames": 57,
+      "complete_frames": 39,
+      "coverage": 0.6842105263157895,
+      "enough_data": false,
+      "elbow_p10_deg": 14.296523039723564,
+      "reach_p90_torso": 1.40009599474499,
+      "height_p90_torso": 0.26095366860761726,
+      "knee_p10_deg": 133.61944885215945,
+      "outside": []
+    },
+    {
+      "stroke": "V2_F03",
+      "first_frame": 171,
+      "last_frame": 218,
+      "span_frames": 48,
+      "complete_frames": 32,
+      "coverage": 0.6666666666666666,
+      "enough_data": false,
+      "elbow_p10_deg": 48.33127638374039,
+      "reach_p90_torso": 1.4450197460082377,
+      "height_p90_torso": 0.44392604580182443,
+      "knee_p10_deg": 125.98560291628952,
+      "outside": []
+    }
+  ]
+}
